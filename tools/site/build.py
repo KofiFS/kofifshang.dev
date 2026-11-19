@@ -9,7 +9,7 @@ Edit the templates here rather than the generated HTML, or your edits will be ov
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import home, pages, cases
+import home, pages, cases, privacy
 from parts import SITE
 
 OUT = os.path.normpath(os.path.join(HERE, "..", "..", "public"))
@@ -24,8 +24,9 @@ files = {
     "work/juicicora.html": cases.juicicora(),
     "work/i-cant-see-you.html": cases.icsy(),
     "work/forest-quest-88.html": cases.fq(),
+    "clutch/privacy.html": privacy.clutch_privacy(),
 }
-routes = ["/", "/work", "/work/clutch", "/work/juicicora", "/work/i-cant-see-you", "/work/forest-quest-88", "/games", "/about", "/start"]
+routes = ["/", "/work", "/work/clutch", "/work/juicicora", "/work/i-cant-see-you", "/work/forest-quest-88", "/games", "/about", "/start", "/clutch/privacy"]
 files["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                         + "".join(f"  <url><loc>{SITE}{r}</loc></url>\n" for r in routes) + "</urlset>\n")
 files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n"
