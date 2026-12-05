@@ -11,6 +11,7 @@ FQ_STEAM = "https://store.steampowered.com/app/4895890/"
 STEAM_PUB = "https://store.steampowered.com/search/?publisher=ShangkoStudio"
 GITHUB = "https://github.com/KofiFS"
 LINKEDIN = "https://www.linkedin.com/in/kofi-shang/"
+DISCORD = "https://discord.gg/56kNp6JKV7"   # Kofi's server "Hi I'm Kofi"; permanent invite, no auto-roles
 
 def icon(name, cls="btn__icon"):
     paths = {
@@ -106,6 +107,7 @@ def nav(active=None, solid=False):
     <div class="menu__social">
       <a href="{GITHUB}" rel="noopener">GitHub</a>
       <a href="{STEAM_PUB}" rel="noopener">Steam</a>
+      <a href="{DISCORD}" rel="noopener">Discord</a>
       <a href="{LINKEDIN}" rel="noopener">LinkedIn</a>
       <a href="mailto:{EMAIL}">{EMAIL}</a>
     </div>
@@ -145,6 +147,7 @@ def foot():
         <h2 id="f-else">Elsewhere</h2>
         <a href="{GITHUB}" rel="noopener">GitHub {o}</a>
         <a href="{STEAM_PUB}" rel="noopener">Steam {o}</a>
+        <a href="{DISCORD}" rel="noopener">Discord {o}</a>
         <a href="{LINKEDIN}" rel="noopener">LinkedIn {o}</a>
         <a href="mailto:{EMAIL}">Email</a>
       </nav>
