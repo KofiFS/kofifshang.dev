@@ -209,7 +209,8 @@ def juicicora():
     hero = cs_hero("Juicicora", "Game · In development", "Juicicora",
                    "A cosy co-op adventure: play a Soul on the island of Elyndor.", btns,
                    [("Role", "Creator and lead developer"), ("Status", "Steam Early Access, December 2027"),
-                    ("Players", "1 to 5, online co-op"), ("Engine", "Unreal Engine 5.6, C++")],
+                    ("Players", "1 to 5, online co-op"), ("Engine", "Unreal Engine 5.6, C++"),
+                    ("Follow", f'<a href="{JUICI_YT}" rel="noopener">YouTube</a> · <a href="{JUICI_IG}" rel="noopener">Instagram</a> · <a href="{DISCORD}" rel="noopener">Discord</a>')],
                    ["Unreal Engine 5.6", "C++", "Replicated multiplayer", "Steamworks", "Data-driven tuning"])
     media = f'''
     <figure class="cs-media" data-reveal="scale">
@@ -300,8 +301,8 @@ def juicicora():
     links = f'''
 <section class="section" aria-labelledby="cs-links">
   <div class="wrap">
-    {shead("06", "Links", "Follow along.", "Wishlisting is the simplest way to hear first: Steam tells you the day Early Access goes live.", hid="cs-links")}
-    {links_block([("Steam", "Wishlist Juicicora", JUICI_STEAM), ("Studio", "More ShangkoStudio games", STEAM_PUB), ("Questions", "Talk to me about it", "/start")])}
+    {shead("06", "Links", "Follow along.", "Wishlisting is the simplest way to hear first: Steam tells you the day Early Access goes live. Clips land on YouTube and Instagram, and the Discord is where players hang out.", hid="cs-links")}
+    {links_block([("Steam", "Wishlist Juicicora", JUICI_STEAM), ("YouTube", "@juicicora", JUICI_YT), ("Instagram", "@juicicora", JUICI_IG), ("Discord", "Hang out with players", DISCORD), ("Website", "juicicora.com", JUICI_SITE), ("Questions", "Talk to me about it", "/start")])}
   </div>
 </section>'''
 
@@ -318,7 +319,8 @@ def icsy():
     hero = cs_hero("I Can't See You", "Game · Launched 10 October 2026", "I Can’t See You",
                    "A multiplayer shooter played in total darkness, where sound is the only thing that finds you.", btns,
                    [("Role", "Developer and publisher"), ("Status", "Early Access · $5.99"),
-                    ("Players", "2 to 8 online, with proximity voice"), ("Engine", "Unreal Engine 5.5, C++")],
+                    ("Players", "2 to 8 online, with proximity voice"), ("Engine", "Unreal Engine 5.5, C++"),
+                    ("Community", f'<a href="{DISCORD}" rel="noopener">Discord</a> · <a href="{ICSY_STEAM}" rel="noopener">Steam</a>')],
                    ["Unreal Engine 5.5", "C++", "Steam sessions", "Opus voice", "Unreal Python"])
     media = f'''
     <figure class="cs-media" data-reveal="scale">
@@ -391,8 +393,8 @@ def icsy():
     links = f'''
 <section class="section" aria-labelledby="cs-links">
   <div class="wrap">
-    {shead("04", "Links", "Play it.", "In Early Access on Steam. Invite friends straight from Steam to join a lobby.", hid="cs-links")}
-    {links_block([("Steam", "I Can’t See You", ICSY_STEAM), ("Studio", "More ShangkoStudio games", STEAM_PUB), ("Questions", "Talk to me about it", "/start")])}
+    {shead("04", "Links", "Play it.", "In Early Access on Steam. Invite friends straight from Steam to join a lobby, or find a group on the Discord.", hid="cs-links")}
+    {links_block([("Steam", "I Can’t See You", ICSY_STEAM), ("Discord", "Find people to play with", DISCORD), ("Studio", "More ShangkoStudio games", STEAM_PUB)])}
   </div>
 </section>'''
 

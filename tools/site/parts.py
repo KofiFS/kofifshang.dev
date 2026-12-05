@@ -11,6 +11,9 @@ FQ_STEAM = "https://store.steampowered.com/app/4895890/"
 STEAM_PUB = "https://store.steampowered.com/search/?publisher=ShangkoStudio"
 GITHUB = "https://github.com/KofiFS"
 LINKEDIN = "https://www.linkedin.com/in/kofi-shang/"
+JUICI_SITE = "https://juicicora.com/"
+JUICI_YT = "https://www.youtube.com/@juicicora"
+JUICI_IG = "https://www.instagram.com/juicicora/"
 DISCORD = "https://discord.gg/56kNp6JKV7"   # Kofi's server "Hi I'm Kofi"; permanent invite, no auto-roles
 
 def icon(name, cls="btn__icon"):

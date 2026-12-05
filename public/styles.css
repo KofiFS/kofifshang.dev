@@ -707,6 +707,9 @@ body.menu-open .nav { z-index: calc(var(--z-menu) + 1); background: transparent;
 .cs-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line-2); }
 .cs-links a { display: flex; flex-direction: column; gap: .375rem; padding: 1.5rem 1.5rem 1.5rem 0; color: var(--t1); border-bottom: 1px solid var(--line); min-height: 44px; }
 .cs-links a + a { padding-left: 1.5rem; border-left: 1px solid var(--line); }
+.cs-links a:nth-child(3n+1) { padding-left: 0; border-left: 0; }
+.meta dd a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-2); }
+.meta dd a:hover { color: var(--tint-lit); }
 .cs-links a span { font-family: var(--mono); font-size: var(--fs-label); letter-spacing: .1em; text-transform: uppercase; color: var(--t3); }
 .cs-links a b { font-family: var(--serif); font-weight: 400; font-size: var(--fs-4); display: inline-flex; align-items: center; gap: .5rem; }
 .cs-links a b svg { width: 18px; height: 18px; transition: transform var(--d) var(--ease); }
